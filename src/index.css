@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* A few small, hand-written touches that are easier to keep outside
+   of Tailwind's utility classes. Everything else in the app uses
+   Tailwind directly inside the components. */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: 'Sora', sans-serif;
+}
+
+/* Thin, unobtrusive scrollbar so the app still feels tidy on desktop */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
